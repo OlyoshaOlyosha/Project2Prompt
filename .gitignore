@@ -212,6 +212,7 @@ __marimo__/
 .minimax/
 .serena
 AGENTS.md
+.memory/
 TODO.md
 
 # Other
